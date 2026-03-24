@@ -106,7 +106,7 @@ voyageai==0.2.3
 cohere==5.6.1
 exa_py==1.15.4
 braintrust[openai-agents]==0.2.6
-braintrust-langchain==0.0.4
+braintrust-langchain==0.2.1
 openai-agents==0.4.2
 langfuse==3.7.0
 nest_asyncio==1.6.0
